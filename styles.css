@@ -1,0 +1,16 @@
+.introjs-skipbutton {
+    display: none !important;
+}
+
+.introjs-prevbutton {
+    display: none !important;
+}
+
+.aiField:disabled .buttonCnf .btn {
+    opacity: 1;
+}
+
+.imageDisplay {
+    max-height: 400px;
+    max-width: 400px;
+}
